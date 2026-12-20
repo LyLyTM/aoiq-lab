@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aoiq-lab"
+version = "0.1.0"
+description = "Exact age of information in slotted FCFS G/G/1/C queues (arXiv:2612.28057)"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools]
+packages = ["aoiq_lab"]
